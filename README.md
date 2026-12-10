@@ -72,6 +72,8 @@ Collection of various llms.txt
 |  | raincamp | [https://raincamp.ai/](https://raincamp.ai/) | [https://raincamp.ai/llms.txt](https://raincamp.ai/llms.txt) | 11 |  |  |
 |  | RainbowKit | [https://rainbowkit.com/](https://rainbowkit.com/) | [https://rainbowkit.com/llms.txt](https://rainbowkit.com/llms.txt) | 660 | [https://rainbowkit.com/llms-full.txt](https://rainbowkit.com/llms-full.txt) | 261091 |
 |  | Resend | [https://resend.com/](https://resend.com/) | [https://resend.com/docs/llms.txt](https://resend.com/docs/llms.txt) | 4141 | [https://resend.com/docs/llms-full.txt](https://resend.com/docs/llms-full.txt) | 130725 |
+|  | Rixl | [https://rixl.com/](https://rixl.com/) | [https://rixl.com/llms.txt](https://rixl.com/llms.txt) | 2079 | [https://rixl.com/llms-full.txt](https://rixl.com/llms-full.txt) | 56361 |
+|  | Rixl Developer Docs | [https://developers.rixl.com/](https://developers.rixl.com/) | [https://developers.rixl.com/llms.txt](https://developers.rixl.com/llms.txt) | 15863 | [https://developers.rixl.com/llms-full.txt](https://developers.rixl.com/llms-full.txt) | 121636 |
 |  | Roc | [https://roc-lang.org/](https://roc-lang.org/) | [https://www.roc-lang.org/llms.txt](https://www.roc-lang.org/llms.txt) | 33425 |  |  |
 |  | Salesbricks | [https://salesbricks.com/](https://salesbricks.com/) | [https://docs.salesbricks.com/llms.txt](https://docs.salesbricks.com/llms.txt) | 1516 | [https://docs.salesbricks.com/llms-full.txt](https://docs.salesbricks.com/llms-full.txt) | 51807 |
 |  | Sardine | [https://sardine.ai/](https://sardine.ai/) | [https://docs.sardine.ai/llms.txt](https://docs.sardine.ai/llms.txt) | 523 | [https://docs.sardine.ai/llms-full.txt](https://docs.sardine.ai/llms-full.txt) | 7795 |
